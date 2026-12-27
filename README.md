@@ -5,7 +5,7 @@ tap and install a product with `brew install wrkhse/tap/<name>`.
 
 ```bash
 brew tap wrkhse/tap
-brew install wrkhse/tap/tack
+brew install wrkhse/tap/atelier
 ```
 
 ## Updates
